@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Массивы</title>
+</head>
+
+<body>
+    <script>
+        // let myArray = new Array(); // пустой массив
+        // let myArray2 = []; // пустой массив
+
+        // myArray.push(1);
+        // myArray.push(2);
+
+        // let clubs = ["Динамо", "Шахтер", "Черноморец"];
+        // document.write(clubs);
+        // document.write("<br /><br />");
+
+        // for(let i = 0; i < clubs.length; i++)
+        //     document.write(clubs[i] + "<br />");
+        // document.write("<br /><br />");
+
+        // for (let index in clubs)
+        //     document.write(clubs[index] + "<br />");
+        // document.write("<br /><br />");
+
+        // document.write(clubs[5] + "<br />"); // undefined - в массиве только три элемента
+        // clubs[5] = "Днепр";
+        // document.write("<br /><br />");
+
+        // for (let i = 0; i < clubs.length; i++)
+        //     document.write(clubs[i] + "<br />");
+        // document.write("<br /><br />");
+
+        // for (let index in clubs)
+        //     document.write(clubs[index] + "<br />");
+
+        // let arr = []
+        // for (let i = 0; i < 10; i++) {
+        //     arr[i] = i + 1;
+        // }
+        // for (let i in arr) {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        // arr.push(13);
+        // for (let i in arr) {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        // arr.unshift(14)
+        // for (let i in arr) {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        // arr.shift()
+        // for (let i in arr) {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        // arr.pop()
+        // for (let i in arr) {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        // arr.reverse()
+        // for (let i in arr) {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        // let arr = []
+        // for (let i = 0; i < 10; i++) {
+        //     arr.push(Math.floor(Math.random() * 100))
+        // }
+        // for(let i in arr)
+        // {
+        //     document.write(arr[i] + " ")
+        // }
+        // document.write("<br/>")
+
+        let arr = []
+        for (let i = 0; i < 10; i++) {
+            arr.push(Math.floor(Math.random() * 100))
+        }
+        for (let i in arr) {
+            document.write(arr[i] + " ")
+        }
+        document.write("<br/>")
+        let sum1 = 0, sum2 = 0, count = 0
+        for (let i in arr) {
+            if (arr[i] % 2 == 0) {
+                sum1 += arr[i]
+            }
+            else {
+                sum2 += arr[i]
+                count++
+            }
+        }
+        document.write("сума четных = " + sum1)
+        document.write("<br/>")
+        document.write("среднее арифметическое = " + sum2 / count)
+        document.write("<br/>")
+
+    </script>
+</body>
+
+</html>
